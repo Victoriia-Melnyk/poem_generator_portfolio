@@ -23,7 +23,7 @@ This Poems Generator Project is a creative, responsive web application with AI i
 
 ## **Preview** 🎉
 
-- **[DEMO](https://victoria-poem-generator.netlify.app/)**
+- **[DEMO](https://my-poetical-generator.netlify.app/)**
 
 ---
 
@@ -38,8 +38,6 @@ This Poems Generator Project is a creative, responsive web application with AI i
 Before running this project, make sure you have the following installed:
 
 - [Git](https://git-scm.com/)
-- [Node.js](https://nodejs.org/) (optional, only if you want to use npm for static server)
-- [npm](https://www.npmjs.com/) (optional)
 
 ## **Installation Instructions**
 
